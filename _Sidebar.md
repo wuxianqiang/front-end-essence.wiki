@@ -1,1 +1,2 @@
-## Getting Started
+# JavaScript
+## 数据类型
